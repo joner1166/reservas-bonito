@@ -33,8 +33,8 @@ const COUNTRY_CODES = [
 const SLOT_MINUTES = 15;
 const MAX_RESERVATIONS_PER_HOUR = 5;
 const RESTAURANT_CAPACITY = 200;
-const HOSTESS_PASSWORD = "162655";
-const MANAGER_PASSWORD = "010690";
+const HOSTESS_PASSWORD = "1234"; // TEMPORAL: cambiar cuando Bonito entregue sus PINs
+const MANAGER_PASSWORD = "1234"; // TEMPORAL: cambiar cuando Bonito entregue sus PINs
 
 // Horarios por día (0=Dom, 1=Lun, ..., 6=Sáb)
 const RESTAURANT_HOURS = {
