@@ -1,0 +1,37 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  # SUPABASE_URL is a public Supabase project endpoint (already hardcoded
+  # client-side) — not a secret. Without this, Netlify's
+  # secrets scanner fails the build because the env var value matches
+  # that public string in the repo.
+  # Bonito: the Supabase URL and anon key are public by design (they ship in
+  # the browser bundle via VITE_*; data is protected by RLS), so they're
+  # omitted too. The service role key and Twilio secrets are NOT listed.
+  SECRETS_SCAN_OMIT_KEYS = "SUPABASE_URL,VITE_SUPABASE_URL,VITE_SUPABASE_ANON_KEY"
+
+# 🔥 PRIMERO API
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+
+# 🔥 HTML propio por vista (para que "Add to Home Screen" tome el manifest/título correcto)
+[[redirects]]
+  from = "/hostessview"
+  to = "/hostessview.html"
+  status = 200
+
+[[redirects]]
+  from = "/managerview"
+  to = "/managerview.html"
+  status = 200
+
+# 🔥 DESPUÉS SPA
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

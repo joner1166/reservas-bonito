@@ -1,0 +1,11 @@
+{
+  "name": "Bonito Manager",
+  "short_name": "Bonito Manager",
+  "start_url": "/managerview",
+  "display": "standalone",
+  "background_color": "#120A1A",
+  "theme_color": "#E8418C",
+  "icons": [
+    { "src": "/icon-bonito.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

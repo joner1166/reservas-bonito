@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMS Opt-In – Bonito Michoacán</title>
+  <link rel="icon" type="image/png" href="/icon-bonito.png" />
+  <link rel="stylesheet" href="/legal.css" />
+</head>
+<body>
+  <div class="papel"></div>
+  <main>
+    <div class="brand"><a href="/"><img src="/logo.png" alt="Bonito Michoacán – Gourmet Mexican Cuisine, Las Vegas, NV" /></a></div>
+
+    <h1>SMS Opt-In</h1>
+    <p class="meta"><strong>Bonito Michoacán Reservation Alerts</strong> · How guests consent to SMS notifications</p>
+
+    <h2>Online Reservations</h2>
+    <p>
+      When a guest books a table on our reservation website,
+      <a class="site-link" href="/">this website</a>,
+      the last step of the form shows the opt-in checkbox below, right before the guest submits the reservation.
+      The checkbox is <strong>unchecked by default</strong> and <strong>optional</strong>: guests can complete their reservation without checking it.
+    </p>
+
+    <div class="opt-in-box">
+      <label>
+        <input type="checkbox" disabled />
+        <span>
+          I agree to receive SMS notifications about my reservation from Bonito Michoacan
+          (up to 2 messages per reservation). Msg &amp; data rates may apply.
+          Reply <strong>STOP</strong> to cancel, <strong>HELP</strong> for help.
+          Consent is not required to complete your reservation.
+          <a href="/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>
+          |
+          <a href="/terms.html" target="_blank" rel="noopener">Terms &amp; Conditions</a>
+        </span>
+      </label>
+      <p class="hint">* Shown exactly as it appears on the reservation form. Unchecked by default and optional.</p>
+    </div>
+
+    <h2>Walk-In Waitlist &amp; Phone Reservations</h2>
+    <p>
+      When a guest joins the waitlist in person, or books by calling the restaurant, the hostess tells the guest that
+      by giving their mobile number they will receive up to 2 text messages (a waitlist or reservation confirmation and,
+      for the waitlist, a table-ready alert), that message and data rates may apply, and that they can reply
+      <strong>STOP</strong> at any time to opt out. The number is entered only if the guest agrees.
+    </p>
+    <div class="callout">
+      <strong>Note:</strong> This consent script is printed directly in the hostess walk-in form, above the
+      "Add to Wait List" button, so the hostess reads it to every guest before submitting.
+    </div>
+
+    <h2>Program Details</h2>
+    <ul>
+      <li><strong>Program name:</strong> Bonito Michoacán Reservation Alerts</li>
+      <li><strong>Sender:</strong> Bonito Michoacán Mexican Restaurant, 3715 S Decatur Blvd, Las Vegas, NV 89103</li>
+      <li><strong>Message types:</strong> Reservation confirmation (with a manage/cancel link), waitlist confirmation, table-ready notification</li>
+      <li><strong>Frequency:</strong> Up to 2 messages per reservation or waitlist visit</li>
+      <li><strong>Rates:</strong> Msg &amp; data rates may apply</li>
+      <li><strong>Opt-out:</strong> Reply <strong>STOP</strong> at any time</li>
+      <li><strong>Help:</strong> Reply <strong>HELP</strong>, call <a href="tel:+17022576810">(702) 257-6810</a> or email <a href="mailto:info@bonitomichoacan.com">info@bonitomichoacan.com</a></li>
+      <li><strong>Privacy:</strong> No mobile information will be shared with third parties or affiliates for marketing or promotional purposes.</li>
+    </ul>
+
+    <h2>Sample Messages</h2>
+    <div class="contact-card">
+      <p><em>Bonito Michoacan — Reservation Confirmed! Hola Maria, we can't wait to host you. Date: Sat, Dec 12 · Time: 7:00 PM · Guests: 4. Need to make changes? Manage or cancel your reservation: [link]. Reply STOP to opt-out, HELP for help.</em></p>
+    </div>
+
+    <footer>
+      &copy; 2026 Bonito Michoacán Mexican Restaurant. All rights reserved. ·
+      <a href="/privacy.html">Privacy Policy</a> ·
+      <a href="/terms.html">Terms &amp; Conditions</a>
+    </footer>
+  </main>
+  <div class="papel"></div>
+  <script>
+    // Show the real booking domain wherever this page is hosted.
+    document.querySelectorAll('.site-link').forEach(function (a) {
+      a.href = location.origin + '/';
+      a.textContent = location.host;
+    });
+  </script>
+</body>
+</html>

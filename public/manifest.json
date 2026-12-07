@@ -1,0 +1,11 @@
+{
+  "name": "Bonito Michoacán",
+  "short_name": "Bonito Michoacán",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FCF8F0",
+  "theme_color": "#E8418C",
+  "icons": [
+    { "src": "/icon-bonito.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

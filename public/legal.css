@@ -1,0 +1,98 @@
+/* Shared styles for Bonito Michoacán legal pages (privacy, terms, SMS opt-in) */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,500&family=Jost:wght@400;500;600&display=swap');
+
+:root {
+  --rosa: #E8418C;
+  --naranja: #F27A2E;
+  --amarillo: #F6C631;
+  --verde: #3DAE6B;
+  --turquesa: #22B8B0;
+  --morado: #7B3FB5;
+  --ink: #2A1F33;
+  --muted: #6C6079;
+  --cream: #FCF8F0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'Jost', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.papel {
+  height: 8px;
+  background: linear-gradient(90deg,
+    var(--rosa) 0 16.6%, var(--naranja) 16.6% 33.3%, var(--amarillo) 33.3% 50%,
+    var(--verde) 50% 66.6%, var(--turquesa) 66.6% 83.3%, var(--morado) 83.3% 100%);
+}
+
+main { max-width: 760px; margin: 0 auto; padding: 36px 24px 56px; }
+
+.brand { display: flex; justify-content: center; margin-bottom: 28px; }
+.brand img { width: 220px; height: auto; }
+
+h1 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 600;
+  font-size: 2rem;
+  line-height: 1.2;
+  margin: 0 0 6px;
+  color: var(--morado);
+}
+.meta { color: var(--muted); margin: 0 0 28px; }
+
+h2 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin: 32px 0 8px;
+  padding-left: 12px;
+  border-left: 4px solid var(--rosa);
+}
+
+a { color: #C02672; font-weight: 500; }
+a:hover { color: var(--morado); }
+
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+
+.callout {
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin: 20px 0;
+  background: #E6F7F5;
+  border-left: 5px solid var(--turquesa);
+}
+
+.opt-in-box {
+  border: 1px solid #E5DCEB;
+  border-radius: 14px;
+  padding: 22px 26px;
+  margin: 24px 0;
+  background: #fff;
+  box-shadow: 0 10px 30px -18px rgba(42, 31, 51, 0.35);
+}
+.opt-in-box label { display: flex; align-items: flex-start; gap: 12px; font-size: 0.95rem; color: #3E3349; }
+.opt-in-box input[type="checkbox"] { margin-top: 5px; flex-shrink: 0; width: 17px; height: 17px; accent-color: var(--rosa); }
+.opt-in-box .hint { font-size: 0.82rem; color: var(--muted); margin: 10px 0 0 29px; }
+
+.contact-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px 22px;
+  border: 1px solid #E5DCEB;
+}
+.contact-card p { margin: 2px 0; }
+
+footer {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid #E5DCEB;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
