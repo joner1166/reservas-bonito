@@ -47,3 +47,12 @@ npm run dev
 - Capacity and limits: `MAX_RESERVATIONS_PER_HOUR`, `RESTAURANT_CAPACITY`, `MAX_CLIENT_GUESTS` in `src/App.jsx`.
 - Tables and zones: `FLOOR_CONFIG` in `src/App.jsx`.
 - Hostess and manager PINs: `HOSTESS_PASSWORD`, `MANAGER_PASSWORD` in `src/App.jsx`.
+
+## Demo data
+Fills the database with fictional guests for today + 6 days (reservations, waitlist,
+seated, cancelled, occupied tables with servers). Demo phones use the fictional
++1 702-555 range, so they never text a real person.
+```bash
+node --env-file=.env.local scripts/demo-data.mjs seed    # refresh the demo (run on demo day)
+node --env-file=.env.local scripts/demo-data.mjs clear   # remove all demo data before going live
+```
