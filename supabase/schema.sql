@@ -282,8 +282,7 @@ begin
   ) then execute 'alter publication supabase_realtime add table public.servers'; end if;
 end $$;
 
+-- Example servers (replace with Bonito's real staff from the hostess Servers tab)
 insert into public.servers (name) values
-  ('JAIME 👴🏻🍋'),('NOE 🐪'),('APACHE 👴🏻'),('PANCHO 👨🏻‍🦲'),('CALERO 🎅🏻'),
-  ('HUGO 🧞'),('PATO 👰‍♂️🐍'),('ALAN'),('VALENTIN 🧛‍♂️'),('WALTER 👳🏻‍♂️'),
-  ('DEYNI 🥦'),('SONIA 🦋'),('CHAKA SEGOVIA'),('SAMUEL')
+  ('ANA 🌺'),('LUIS 🌵'),('SOFIA 🦋')
 on conflict do nothing;
